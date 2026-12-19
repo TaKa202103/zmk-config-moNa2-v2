@@ -144,8 +144,8 @@
             bindings =
                 <&macro_tap>,
                 <&none &kp SPACE>,
-                <&macro_wait_time 150>,
-                <&kp BACKSPACE &kp EXCLAMATION &kp LS(Y) &kp U &kp R &kp I &kp HASH &kp NUMBER_1 &kp NUMBER_0 &kp NUMBER_0 &kp NUMBER_3 &kp ENTER>,
+                <&macro_wait_time 100>,
+                <&kp BACKSPACE &kp EXCLAMATION &kp LS(Y) &kp U &kp T &kp O &kp HASH &kp NUMBER_0 &kp NUMBER_5 &kp NUMBER_3 &kp NUMBER_1 &kp ENTER>,
                 <&macro_release>;
 
             label = "NEWPASS";
