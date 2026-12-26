@@ -19,6 +19,13 @@
 #define MOUSE 6
 #define SCROLL 7
 
+// Chirakey / ZMK Studio
+#if defined(CONFIG_ZMK_STUDIO)
+#define STUDIO_UNLOCK &studio_unlock
+#else
+#define STUDIO_UNLOCK &trans
+#endif
+
 &mt {
     tapping-term-ms = <180>;
     quick-tap-ms = <250>;
@@ -500,6 +507,17 @@
             flavor = "balanced";
             quick-tap-ms = <200>;
         };
+        
+        mt_slow: mt_slow {
+            compatible = "zmk,behavior-hold-tap";
+            label = "MOD_TAP_SLOW";
+            #binding-cells = <2>;
+            bindings = <&kp>, <&kp>;
+
+            tapping-term-ms = <400>;
+            quick-tap-ms = <250>;
+            flavor = "balanced";
+        };
     };
 
     keymap {
@@ -508,8 +526,8 @@
         DEFAULT {
             bindings = <
 &mt ESC Q           &kp W         &kp E         &kp R                  &kp T                                                           &kp Y                   &kp U  &kp I      &kp O    &lt 7 P
-&mt LEFT_SHIFT A    &kp S         &kp D         &lt 6 F                &mt LS(LG(S)) G                                  &kp MINUS      &kp H                   &kp J  &kp K      &kp L    &lt 4 SQT
-&mt LCTRL Z  &kp X         &kp C         &kp V                  &kp B                   &mt TILDE UNDERSCORE     &kp SEMI       &kp N                   &kp M  &kp COMMA  &kp DOT  &mt RIGHT_SHIFT SLASH
+&mt LEFT_SHIFT A    &kp S         &kp D         &lt 6 F                &mt_slow LS(LG(S)) G                             &kp MINUS      &kp H                   &kp J  &kp K      &kp L    &lt 4 SQT
+&mt LCTRL Z         &kp X         &kp C         &kp V                  &kp B                   &mt TILDE UNDERSCORE     &kp SEMI       &kp N                   &kp M  &kp COMMA  &kp DOT  &mt RIGHT_SHIFT SLASH
 &kp LCTRL           &kp LEFT_WIN  &kp LEFT_ALT  &lt_to_layer_0 5 INT5  &lt_to_layer_0 2 SPACE  &lt_to_layer_0 3 INT2    &kp BACKSPACE  &lt_to_layer_0 1 ENTER                             &kp DEL
             >;
 
@@ -551,10 +569,10 @@
 
         BLUETOOTH {
             bindings = <
-&trans  &trans  &trans  &trans  &trans                            &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
-&trans  &trans  &trans  &trans  &trans            &bt BT_CLR_ALL  &bt BT_CLR    &KAOname      &NewPass      &tog_ls_on    &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &bootloader     &trans        &trans        &trans        &trans        &KAOname
-&trans  &trans  &trans  &trans  &trans  &trans    &trans          &trans                                                  &NewPass
+STUDIO_UNLOCK  &trans  &trans  &trans  &trans                            &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4
+&trans         &trans  &trans  &trans  &trans            &bt BT_CLR_ALL  &bt BT_CLR    &KAOname      &NewPass      &tog_ls_on    &trans
+&trans         &trans  &trans  &trans  &trans  &trans    &bootloader     &trans        &trans        &trans        &trans        &KAOname
+&trans         &trans  &trans  &trans  &trans  &trans    &trans          &trans                                                  &NewPass
             >;
 
             sensor-bindings = <&inc_dec_kp LEFT RIGHT>;
