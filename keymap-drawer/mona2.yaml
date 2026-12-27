@@ -173,7 +173,7 @@ layers:
   - '&Win_right'
   - Alt+F4
   '4':
-  - {t: ▽, type: trans}
+  - '&studio_unlock'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
