@@ -20,11 +20,7 @@
 #define SCROLL 7
 
 // Chirakey / ZMK Studio
-#if defined(CONFIG_ZMK_STUDIO)
 #define STUDIO_UNLOCK &studio_unlock
-#else
-#define STUDIO_UNLOCK &trans
-#endif
 
 &mt {
     tapping-term-ms = <180>;
