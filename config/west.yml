@@ -77,10 +77,6 @@ manifest:
     - name: zmk-feature-kscan-diagnostics
       remote: cormoran
       revision: main
-    # キースイッチ診断のライブ表示 (kscan-diagnostics の推奨依存)
-    - name: zmk-feature-input-stream
-      remote: cormoran
-      revision: main
     # スタック使用量など開発者向けツール
     - name: zmk-module-devtool
       remote: cormoran
@@ -113,12 +109,12 @@ manifest:
     - name: zmk-feature-os-detection
       remote: cormoran
       revision: main
-
+      
     # Chirakey Secure Input Stream
     - name: zmk-feature-input-stream
       remote: 4mplelab
-      revision: b2d46c4fa4b34b39421c8335c52ce41853b64a11
-
+      revision: main
+      
     # PMW3610
     - name: zmk-pmw3610-driver
       remote: badjeff
