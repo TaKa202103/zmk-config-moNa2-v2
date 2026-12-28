@@ -156,6 +156,7 @@
 
 };
 
+
 // Trackball Input Listener -------------------
 
 &trackball_central_listener {
@@ -165,14 +166,15 @@
 
     // Normal Mouse Mode
     input-processors = <
-        &mg 
+        &mg
         &scroll_runtime_input_processor
-        &mouse_runtime_input_processor    
-        &zip_scroll_scaler 1 60 
-        &inertial_scroll>;
+        &mouse_runtime_input_processor
+        &zip_scroll_scaler 1 60
+        &inertial_scroll
         // &pointer_accel
         &zip_temp_layer 6 10000
     >;
+
 
     // Scroll Mode - Layer 7
     scroller {
