@@ -7,3 +7,6 @@ requires: [xiao_ble]
 features:
   - keys
   - studio
+siblings:
+  - mona2_r
+  - mona2_l
