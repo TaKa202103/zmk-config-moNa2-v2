@@ -114,28 +114,51 @@ manifest:
     - name: zmk-feature-input-stream
       remote: 4mplelab
       revision:  b2d46c4fa4b34b39421c8335c52ce41853b64a11
-      
-    # PMW3610
-    - name: zmk-pmw3610-driver
-      remote: badjeff
+
+        # ── 既存モジュール ──────────────────────────────────────────
+    # トラックボール (PMW3610)
+    # DYA Studio の「トラックボールセンサー」診断タブを使うため、
+    # badjeff/zmk-pmw3610-driver から cormoran さんの custom Studio RPC 対応版へ移行。
+    # compatible が "pixart,pmw3610-alt" -> "cormoran,pmw3610" に変わり、
+    # swap-xy / invert-x / invert-y は devicetree プロパティではなく
+    # CONFIG_PMW3610_SWAP_XY / _INVERT_X / _INVERT_Y (かつ Studio から実行時変更可) になる。
+    - name: zmk-driver-pmw3610-with-custom-studio-rpc
+      remote: cormoran
       revision: main
-      path: modules/zmk-pmw3610-driver-badjeff
+
+    # v0.3 ブランチは Zephyr 3.5 向けなので main (最新 ZMK 向け) へ切替
+    # RGB LED
+    - name: zmk-rgbled-widget
+      remote: caksoylar
+      revision: main
+    # Input Processor Keybind
+    - name: zmk-input-processor-keybind
+      remote: zettaface
+      revision: main
+
+    # ── Mouse Gesture (kot149 + custom RPC) ─────────────────────
+    # zmk-module-mouse-gesture-rpc は expose-mg-set-to-studio を main へ
+    # マージ済みのため main を参照する。ZMK v0.4 の endpoints API 改名対応と
+    # 慣性スクロールの既定オフもモジュール側に取り込まれているので、
+    # 以前あった互換シム (compat/) は不要になり削除した。
+    - name: zmk-mouse-gesture
+      remote: shakushakupanda
+      revision: suppress-cursor-while-active
+    - name: zmk-module-mouse-gesture-rpc
+      remote: shakushakupanda
+      revision: main
+      
+    # PMW3610 - badjeff版（予備・現在は無効）
+    # - name: zmk-pmw3610-driver
+    #   remote: badjeff
+    #   revision: main
+    #   path: modules/zmk-pmw3610-driver-badjeff
 
     # Report Rate Limit
     - name: zmk-input-processor-report-rate-limit
       remote: badjeff
       revision: main
       path: modules/zmk-input-processor-report-rate-limit
-
-    # RGB LED
-    - name: zmk-rgbled-widget
-      remote: caksoylar
-      revision: main
-
-    # Input Processor Keybind
-    - name: zmk-input-processor-keybind
-      remote: zettaface
-      revision: main
 
     # Scroll Snap
     - name: zmk-scroll-snap
