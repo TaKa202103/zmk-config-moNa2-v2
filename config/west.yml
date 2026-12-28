@@ -17,10 +17,10 @@ manifest:
       url-base: https://github.com/kot149
     - name: shakushakupanda  # <-- mouse gesture RPC module
       url-base: https://github.com/shakushakupanda
-    - name: oleksandrmaslov
-      url-base: https://github.com/oleksandrmaslov
     - name: 4mplelab
       url-base: https://github.com/4mplelab
+   # - name: oleksandrmaslov
+   #   url-base: https://github.com/oleksandrmaslov
 
   projects:
 
@@ -166,10 +166,10 @@ manifest:
       revision: v1
       path: modules/zmk-scroll-snap
 
-    # Pointing Acceleration
-    - name: zmk-pointing-acceleration
-      remote: oleksandrmaslov
-      revision: main
+    # Pointing Acceleration（現在は無効）
+    # - name: zmk-pointing-acceleration
+    #   remote: oleksandrmaslov
+    #   revision: main
 
   self:
     path: config
