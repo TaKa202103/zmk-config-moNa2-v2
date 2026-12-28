@@ -22,11 +22,11 @@
 #       (指定しないと CI が "Missing ZMK Compat" で失敗する)。
 ---
 include:
-  - board: xiao_ble/nrf52840/zmk
+  - board: xiao_ble//zmk
     shield: mona2_r rgbled_adapter
     snippet: studio-rpc-usb-uart
     artifact-name: mona2_r-pmw3610
-  - board: xiao_ble/nrf52840/zmk
+  - board: xiao_ble//zmk
     shield: mona2_l rgbled_adapter
-  - board: xiao_ble/nrf52840/zmk
+  - board: xiao_ble//zmk
     shield: settings_reset
