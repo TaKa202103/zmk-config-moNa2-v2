@@ -113,7 +113,7 @@ manifest:
     # Chirakey Secure Input Stream
     - name: zmk-feature-input-stream
       remote: 4mplelab
-      revision: main
+      revision:  b2d46c4fa4b34b39421c8335c52ce41853b64a11
       
     # PMW3610
     - name: zmk-pmw3610-driver
