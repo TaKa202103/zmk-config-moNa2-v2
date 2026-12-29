@@ -7,6 +7,12 @@
 #include <dt-bindings/zmk/mouse-gesture.h>
 //#include <behaviors/input_gestures_accel.dtsi>
 
+// Matrix Transform -------------------
+
+&default_transform {
+    col-offset = <6>;
+};
+
 // Key Scan -------------------
 
 &kscan0 {
