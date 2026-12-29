@@ -161,10 +161,10 @@ manifest:
       path: modules/zmk-input-processor-report-rate-limit
 
     # Scroll Snap
-    - name: zmk-scroll-snap
-      remote: kot149
-      revision: v1
-      path: modules/zmk-scroll-snap
+    # - name: zmk-scroll-snap
+    #   remote: kot149
+    #   revision: v1
+    #   path: modules/zmk-scroll-snap
 
     # Pointing Acceleration（現在は無効）
     # - name: zmk-pointing-acceleration
