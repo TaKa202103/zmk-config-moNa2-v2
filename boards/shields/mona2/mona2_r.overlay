@@ -30,15 +30,15 @@
 
 // Scroll Snap -------------------
 
-&zip_scroll_snap {
-    x-threshold = <5 8>;
-    y-threshold = <8 5>;
-    require-n-samples = <8>;
-    immediate-snap-threshold = <750>;
-    lock-duration-ms = <175>;
-    lock-for-next-n-events = <8>;
-    idle-reset-timeout-ms = <175>;
-};
+// &zip_scroll_snap {
+//     x-threshold = <5 8>;
+//     y-threshold = <8 5>;
+//     require-n-samples = <8>;
+//     immediate-snap-threshold = <750>;
+//     lock-duration-ms = <175>;
+//     lock-for-next-n-events = <8>;
+//     idle-reset-timeout-ms = <175>;
+// };
 
 
 // SPI Pin Control -------------------
