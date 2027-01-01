@@ -10,7 +10,7 @@
 #include <dt-bindings/zmk/pointing.h>
 
 #undef ZMK_POINTING_DEFAULT_SCRL_VAL
-#define ZMK_POINTING_DEFAULT_SCRL_VAL 1000
+#define ZMK_POINTING_DEFAULT_SCRL_VAL 50
 
 #define DEFAULT 0
 #define FUNCTION 1
