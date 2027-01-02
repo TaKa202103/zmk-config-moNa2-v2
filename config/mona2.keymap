@@ -522,7 +522,7 @@
             #sensor-binding-cells = <0>;
             bindings = <&msc SCRL_UP>, <&msc SCRL_DOWN>;
 
-            tap-ms = <15>;
+            tap-ms = <18>;
         };
 
         scroll_left_right: mouse_wheel_right_left {
@@ -530,7 +530,7 @@
             #sensor-binding-cells = <0>;
             bindings = <&msc SCRL_LEFT>, <&msc SCRL_RIGHT>;
 
-            tap-ms = <15>;
+            tap-ms = <18>;
         };
 
         tog_off: toggle_layer_off {
